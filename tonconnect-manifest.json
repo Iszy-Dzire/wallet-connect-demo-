@@ -1,0 +1,20 @@
+{
+  "name": "Multi-Chain Test Funding",
+  "description": "A small demo page for sending test tokens to Sepolia, Solana Devnet and TON testnet.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "theme_color": "#00c896",
+  "background_color": "#0f1113",
+  "display": "standalone",
+  "host": "<YOUR_SITE_HOST>",
+  "permissions": [
+    "ton_sign",
+    "ton_send"
+  ]
+}

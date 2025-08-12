@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Multi-Chain Test Funding</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Multi-Chain Test Funding</h1>
+
+    <div class="selector">
+      <label for="chainSelect">Choose Chain</label>
+      <select id="chainSelect">
+        <option value="evm">Ethereum (Sepolia testnet)</option>
+        <option value="solana">Solana (Devnet)</option>
+        <option value="ton">TON (Testnet)</option>
+      </select>
+    </div>
+
+    <div class="controls">
+      <button id="connectBtn">Connect Wallet</button>
+      <button id="fundBtn" disabled>Fund (Send Test Token)</button>
+    </div>
+
+    <p id="account" class="muted"></p>
+    <p id="status" class="muted"></p>
+
+    <div class="notes">
+      <p>Use mobile wallet in-app browser for best mobile experience (e.g., Phantom, MetaMask mobile, Tonkeeper).</p>
+    </div>
+  </div>
+
+  <!-- Ethers.js -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+
+  <!-- Web3Modal + WalletConnect (for EVM wallets) -->
+  <script src="https://unpkg.com/web3modal@1.9.12/dist/index.js"></script>
+  <script src="https://unpkg.com/@walletconnect/web3-provider@1.8.0/dist/umd/index.min.js"></script>
+
+  <!-- Solana Web3 (for Solana wallets) -->
+  <script src="https://cdn.jsdelivr.net/npm/@solana/web3.js@1.73.0/lib/index.iife.min.js"></script>
+
+  <!-- TonConnect (UMD build) - CDN path used here; if issues, I'll update it. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tonconnect/sdk/dist/tonconnect.umd.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
